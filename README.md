@@ -1,3 +1,7 @@
+
+
+Mini lectures for 207, Fall 2018.
+
 # Lecture 1 - refactoring, technical debt
 https://github.com/ColinChartier/RefactoringTalk
 https://docs.google.com/presentation/d/18pQ6XVsu3sVqrY9NFsPL3C50yfzg-8SpTJhcvOrhMvM/edit
